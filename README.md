@@ -1,9 +1,7 @@
-0 F not passed Needs improvement
-PS C:\Users\Admin\Desktop> node grade.js
-50 F not passed Needs improvement
-PS C:\Users\Admin\Desktop> node grade.js
-51 F passed Needs improvement
-PS C:\Users\Admin\Desktop> node grade.js
-91 A passed Excellent result
-PS C:\Users\Admin\Desktop> node grade.js
-100 A passed Excellent result
+| ქულა | მოსალოდნელი შეფასება |     რა  დაბეჭდა პროგრამამ      |
+|  ---  | --------------------- | ------------------------------ |
+|   0   |          F            | F not passed Needs improvement | 
+|   50  |          F            | F not passed Needs improvement |
+|   51  |          F            | F passed Needs improvement     |
+|   91  |          A            | A passed Excellent result      |
+|   100 |          A            | A passed Excellent result      |
