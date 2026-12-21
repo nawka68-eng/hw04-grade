@@ -22,9 +22,10 @@ switch (grade) {
         case "D":
         message = "Below average";
         break;
-        casw "E";
-        message = "Pssable";
+        case "E";
+        message = "Passable";
         break;
         default:
-        message = "Needs improvement"; }
+        message = "Needs improvement"; 
+        }
         console.log(score, grade, status, message);
