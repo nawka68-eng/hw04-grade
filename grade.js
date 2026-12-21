@@ -22,7 +22,7 @@ switch (grade) {
         case "D":
         message = "Below average";
         break;
-        case "E";
+        case "E":
         message = "Passable";
         break;
         default:
